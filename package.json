@@ -1,0 +1,14 @@
+{
+  "name": "guanlan-market",
+  "version": "0.6.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate-artifact.mjs",
+    "dev": "node scripts/bundle.mjs && node scripts/dev.mjs",
+    "test": "npm run build && npm run validate && node scripts/test.mjs"
+  }
+}

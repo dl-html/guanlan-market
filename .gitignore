@@ -1,0 +1,10 @@
+dist/
+node_modules/
+worker/index.js
+
+public/archive.js
+.openai/
+.env
+.env.*
+*.log
+.DS_Store

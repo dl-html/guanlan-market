@@ -1,0 +1,95 @@
+.simulation{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;min-width:0;font-variant-numeric:tabular-nums}
+#extra:has(.simulation){grid-template-columns:minmax(0,1fr)}
+.simControls,.simControls .tools,.simTableTop,.simCaption,.simChart>.bar{flex-wrap:wrap;gap:8px}
+.simControls .tools{min-width:0}
+.simControls select{max-width:min(68vw,310px);font-size:16px;font-weight:600}
+.simControls .soft,.simForm button.soft{min-height:36px}
+.simCaption{color:var(--muted);display:flex;align-items:center;font-size:14px;margin:-4px 0 0}
+.simCaption .pill{color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,transparent);padding:4px 10px}
+.simCaption button{margin-left:auto}
+.simStats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:20px 0}
+.simStat{padding:0 clamp(12px,1.6vw,28px);border-right:1px solid var(--edge);min-width:0;overflow-wrap:anywhere}
+.simStat:last-child{border:none}
+.simStat small,.simStat>div{font-size:14px;color:var(--muted)}
+.simStat strong{display:block;font-size:clamp(21px,1.95vw,34px);font-weight:620;line-height:1.35;margin:4px 0}
+.simStat:first-child strong{color:var(--fg)}
+.simStat>div{line-height:1.55}
+.simVisual{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(310px,1fr);gap:14px}
+.simChart,.simWeights{padding:16px 19px;min-width:0}
+.simChart .tabs button,.simTableTop .tabs button{padding:7px 10px}
+#simReadout{display:flex;flex-wrap:wrap;align-items:baseline;min-height:31px;gap:10px;margin:10px 0 6px;font-size:14px}
+#simReadout strong{font-size:19px;font-weight:600}
+#simPlot{height:216px;touch-action:pan-y;cursor:crosshair}
+#simPlot svg{width:100%;height:100%;display:block;outline-offset:3px}
+#simPlot text{fill:var(--muted);font-size:12px}
+.simWeights{display:flex;flex-direction:column;gap:14px}
+.simDistribution{flex:1;display:flex;justify-content:space-evenly;align-items:center;gap:18px}
+.simRing{width:47%;max-width:190px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center}
+.simRing>div{background:var(--card);border-radius:50%;width:75%;aspect-ratio:1;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px}
+.simRing b{font-size:clamp(18px,1.6vw,26px);font-weight:600}
+.simRing small{font-size:13px}
+.simLegend{display:grid;gap:12px;flex:1;max-width:240px}
+.simLegend div{display:flex;align-items:center;gap:7px;font-size:14px}
+.simLegend i{width:9px;height:9px;border-radius:3px}
+.simLegend b{margin-left:auto;font-weight:550}
+.simLegend span{color:var(--muted)}
+.simTableTop{padding:13px 18px}
+.simScroll{overflow:auto;max-height:50vh;scrollbar-width:thin}
+.simScroll table{border-collapse:separate;border-spacing:0;white-space:nowrap;width:100%;text-align:right;font-size:15px}
+.simScroll :is(th,td){padding:12px 15px;border-bottom:1px solid var(--edge);background:var(--card)}
+.simScroll th{font-weight:500;font-size:14px;color:var(--muted);background:var(--raised);position:sticky;top:0;z-index:1}
+.simScroll :is(th,td):first-child{position:sticky;left:0;text-align:left}
+.simScroll th:first-child{z-index:2}
+.simScroll td small{display:block;margin-top:2px;font-size:12px}
+.simScroll .tools{justify-content:flex-end;gap:6px}
+.simSymbol{text-align:left;font-size:15px;font-weight:560}
+.simSymbol small{font-weight:400}
+.simSymbol:hover{color:var(--accent)}
+.simScroll tr:hover td{background:var(--raised)}
+.simScroll button.soft{min-height:32px}
+.simFooter{font-size:13px;color:var(--muted);padding:11px 18px;margin:0}
+.simEmpty{text-align:center;padding:32px 15px;color:var(--muted);display:grid;place-items:center;gap:10px}
+.simEmpty strong{font-size:17px;color:var(--fg)}
+.simEmpty p{margin:0}
+.simForm{display:grid;gap:14px;padding-top:4px}
+.simForm p{font-size:14px;line-height:1.6;margin:0}
+.simForm p+p{margin-top:0}
+.simForm label{display:grid;gap:6px;font-size:14px;color:var(--muted);min-width:0}
+.simForm :is(select,input){display:block;min-width:0;width:100%;background:var(--bg);border:1px solid var(--edge);padding:10px 12px;border-radius:8px;font:inherit;font-size:16px;color:var(--fg)}
+.simForm :is(select,input):focus{outline:1px solid var(--accent)}
+.simForm select{appearance:none;background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%238195aa' stroke-width='2' fill='none'/%3E%3C/svg%3E") no-repeat right 12px center;padding-right:30px}
+.simFields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.simForm .simSide button{padding:9px 10px;flex:1}
+.simForm .simSide button.on{background:var(--raised);color:var(--accent)}
+.simForm :disabled{opacity:.53;cursor:default}
+.simForm .bar{flex-wrap:wrap}
+.simForm .more{color:var(--accent);font-size:14px}
+#simEstimate{background:var(--bg);border-radius:8px;padding:12px;display:grid;gap:7px}
+#simEstimate b{font-size:15px;font-weight:570}
+.simError,.simDanger{color:var(--red)!important;text-align:left;font-size:14px}
+.simError:empty{display:none}
+@media(min-width:761px) and (max-width:1150px){.simStat>div{font-size:13px}.simStat strong{font-size:21px}.simDistribution{gap:11px}.simWeights{padding-inline:13px}.simVisual{grid-template-columns:minmax(0,1.6fr) minmax(290px,1fr)}}
+@media(max-width:760px){
+ .simulation,.simVisual{gap:10px}
+ .simVisual{grid-template-columns:minmax(0,1fr)}
+ .simWeights,.simChart{padding:13px}
+ .simStats{grid-template-columns:repeat(2,minmax(0,1fr));padding:14px 0;row-gap:15px}
+ .simStat:nth-child(even){border:none}
+ .simStat strong{font-size:clamp(17px,4.8vw,24px)}
+ .simStat small,.simStat>div{font-size:12px}
+ .simStat{padding-inline:11px}
+ .simCaption{font-size:13px;margin-top:0}
+ .simControls .tools{width:100%}
+ .simControls select{flex:1;max-width:100%;min-width:110px}
+ .simControls .tools:last-child{justify-content:space-between;gap:5px}
+ .simControls .soft,.simControls .action{font-size:14px;padding-inline:9px}
+ .simVisual .tabs,.simTableTop .tabs{gap:1px}
+ .simVisual .tabs button,.simTableTop .tabs button{font-size:13px;padding:7px 6px}
+ .simDistribution{gap:18px;padding:5px}
+ .simRing{max-width:142px}
+ .simScroll :is(td,th){font-size:14px;padding:10px}
+ .simScroll .emblem{display:none}
+ .simTableTop{padding:10px}
+ .simForm :is(select,input){padding-inline:8px}
+ .simForm select{padding-right:28px}
+}
